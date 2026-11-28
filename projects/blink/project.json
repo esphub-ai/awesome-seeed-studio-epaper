@@ -1,0 +1,13 @@
+{
+  "id": "4dfa65bb-50ed-4159-b3e1-02d8b0cf04f5",
+  "name": "XIAO ePaper & TRMNL Blink",
+  "description": "Blink the onboard user LED on GPIO21 every half second.",
+  "boards": [
+    "seeed-studio/xiao-epaper-display-board-ee02",
+    "seeed-studio/xiao-epaper-display-board-ee03",
+    "seeed-studio/xiao-epaper-display-board-ee04",
+    "seeed-studio/xiao-epaper-display-board-ee05",
+    "seeed-studio/trmnl-7-5-og-diy-kit"
+  ],
+  "upstream": "https://github.com/arduino/arduino-examples/blob/50b66a3ce1e4e5e69cd96d3af5ca41a3383b311a/examples/01.Basics/Blink/Blink.ino"
+}
