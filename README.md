@@ -12,11 +12,12 @@ EspHub projects and firmware examples for the **Seeed Studio XIAO ePaper and TRM
 | `seeed-studio/xiao-epaper-display-board-ee05` | Seeed Studio XIAO ePaper Display Board EE05 | `esp32s3` | 16 MB (Quad) | Octal |
 | `seeed-studio/trmnl-7-5-og-diy-kit` | Seeed Studio TRMNL 7.5″ (OG) DIY Kit | `esp32s3` | 16 MB (Quad) | Octal |
 
-## Projects
+## Projects (0)
+
+No native ESP-IDF projects yet. Arduino and UiFlow example ports are not carried in this repository; projects added here are native ESP-IDF apps that pull upstream code through FetchContent with minimal patches.
 
 | Slug | Name | Boards | EspHub Project ID |
 |---|---|---|---|
-| `blink` | XIAO ePaper & TRMNL Blink | `seeed-studio/xiao-epaper-display-board-ee02`, `seeed-studio/xiao-epaper-display-board-ee03`, `seeed-studio/xiao-epaper-display-board-ee04`, `seeed-studio/xiao-epaper-display-board-ee05`, `seeed-studio/trmnl-7-5-og-diy-kit` | `4dfa65bb-50ed-4159-b3e1-02d8b0cf04f5` |
 
 ## Local Validation & Build
 
