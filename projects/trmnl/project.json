@@ -1,7 +1,7 @@
 {
   "id": "d34ceb54-1c6d-4e9b-becb-fb2d37a7a627",
-  "name": "TRMNL for 7.5\" OG DIY Kit",
-  "description": "EspHub port of usetrmnl/trmnl-firmware (commit d7450544) for Seeed Studio TRMNL 7.5\" (OG) DIY Kit. Official GPL-3.0 e-paper dashboard firmware supporting the TRMNL cloud service or a self-hosted BYOS backend, Wi-Fi provisioning portal, PNG/BMP/JPEG rendering, and deep-sleep scheduled refreshes. Requires pairing with a TRMNL server or compatible BYOS backend; upstream OTA is disabled in favor of EspHub Bootloader.",
+  "name": "TRMNL E-Ink Dashboard",
+  "description": "EspHub port of usetrmnl/trmnl-firmware (commit d7450544) for Seeed Studio TRMNL 7.5\" (OG) DIY Kit and Seeed Studio reTerminal E1001, E1002, E1003, and E1004. Official GPL-3.0 e-paper dashboard firmware supporting the TRMNL cloud service or a self-hosted BYOS backend, Wi-Fi provisioning portal, PNG/BMP/JPEG rendering, and deep-sleep scheduled refreshes. Requires pairing with a TRMNL server or compatible BYOS backend; upstream OTA is disabled in favor of EspHub Bootloader.",
   "boards": [
     "seeed-studio/trmnl-7-5-og-diy-kit"
   ],
