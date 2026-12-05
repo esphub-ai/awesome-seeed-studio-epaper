@@ -2,6 +2,15 @@
 
 EspHub projects and firmware examples for the **Seeed Studio XIAO ePaper and TRMNL** series (`seeed-studio/xiao-epaper-display-board-ee02`, `seeed-studio/xiao-epaper-display-board-ee03`, `seeed-studio/xiao-epaper-display-board-ee04`, `seeed-studio/xiao-epaper-display-board-ee05`, `seeed-studio/trmnl-7-5-og-diy-kit`).
 
+## On EspHub
+
+[EspHub](https://esphub.ai) gives coding agents such as Claude Code, Codex, and Cursor MCP tools to build, wirelessly OTA-flash, roll back, and remotely access ESP32 boards. The projects in this repository are published to the EspHub catalog and can be installed over the air.
+
+- **Board pages:** [Seeed Studio XIAO ePaper Display Board EE02](https://esphub.ai/boards/seeed-studio/xiao-epaper-display-board-ee02) · [Seeed Studio XIAO ePaper Display Board EE03](https://esphub.ai/boards/seeed-studio/xiao-epaper-display-board-ee03) · [Seeed Studio XIAO ePaper Display Board EE04](https://esphub.ai/boards/seeed-studio/xiao-epaper-display-board-ee04) · [Seeed Studio XIAO ePaper Display Board EE05](https://esphub.ai/boards/seeed-studio/xiao-epaper-display-board-ee05) · [Seeed Studio TRMNL 7.5″ (OG) DIY Kit](https://esphub.ai/boards/seeed-studio/trmnl-7-5-og-diy-kit)
+- **Project pages:** [TRMNL E-Ink Dashboard](https://esphub.ai/projects/trmnl-e-ink-dashboard)
+- **Compare:** [ESP32-S3 boards with display](https://esphub.ai/boards/best/esp32-s3-display) · [ESP32 e-paper boards](https://esphub.ai/boards/best/esp32-epaper) · [Battery-powered ESP32 boards](https://esphub.ai/boards/best/esp32-battery)
+- **Browse:** [All Seeed Studio boards](https://esphub.ai/boards/seeed-studio) · [All ESP32 boards](https://esphub.ai/boards) · [All projects](https://esphub.ai/projects)
+
 ## Supported Boards
 
 | Board ID | Model | SoC | Flash | PSRAM |
